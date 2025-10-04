@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>My Todo List</h1>
+
+    <!-- Form Tambah Task -->
+    <div class="form-section">
+      <input type="text" id="todo-input" placeholder="Add a todo..."/>
+      <input type="date" id="date-input"/>
+      <button id="add-btn">+</button>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+      <select id="filter-select">
+        <option value="all">Show All</option>
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+      <button id="delete-all-btn">DELETE ALL</button>
+    </div>
+
+    <!-- Counter -->
+    <div id="counter">0 Pending / 0 Total</div>
+
+    <!-- Tabel List -->
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="todo-list">
+        <tr class="empty-row"><td colspan="4">No task found</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+:root{
+  --bg-1: #071033;
+  --bg-2: #0b2a66;
+  --accent: #06b6d4;
+  --primary: #3b82f6;
+  --muted: #9fb8e6;
+  --success: #10b981;
+  --danger:  #ef4444;
+  --glass: rgba(255,255,255,0.05);
+}
+
+*{box-sizing:border-box}
+html,body{
+  height:100%;
+  margin:0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  color: #e6f0ff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:36px;
+}
+
+.container{
+  width: 650px;
+  max-width: 100%;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 16px;
+  padding:22px;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.6);
+}
+
+h1{
+  text-align:center;
+  margin:0 0 20px;
+  font-size:24px;
+  color: var(--accent);
+}
+
+.form-section{
+  display:flex;
+  gap:10px;
+  margin-bottom:14px;
+}
+
+#todo-input, #date-input {
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.08);
+  padding:10px 12px;
+  background: var(--glass);
+  color: #fff;
+  font-size:14px;
+  flex:1;
+}
+
+#todo-input{ flex:2; }
+
+#add-btn{
+  width:44px;
+  height:44px;
+  border-radius:10px;
+  border:none;
+  background: var(--primary);
+  color: white;
+  font-size:20px;
+  cursor:pointer;
+}
+#add-btn:hover{ background:#2563eb; }
+
+.actions{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+
+.actions select, .actions button{
+  padding:8px 12px;
+  border-radius:8px;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+}
+
+#filter-select{
+  background: var(--glass);
+  color: var(--primary);
+}
+
+#delete-all-btn{
+  background: var(--danger);
+  color: white;
+}
+
+#counter{
+  text-align:right;
+  margin-bottom:12px;
+  font-size:13px;
+  color: var(--muted);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+th, td{
+  padding:12px;
+  text-align:center;
+}
+thead{
+  background: rgba(59,130,246,0.2);
+}
+tbody tr:nth-child(even){
+  background: rgba(255,255,255,0.03);
+}
+
+.action-btn{
+  padding:6px 10px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  margin:0 2px;
+}
+.complete-btn{
+  background: var(--success);
+  color:white;
+}
+.delete-btn{
+  background: var(--danger);
+  color:white;
+}
+
+.completed td{
+  text-decoration: line-through;
+  opacity:0.7;
+}
